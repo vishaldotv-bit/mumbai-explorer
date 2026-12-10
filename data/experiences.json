@@ -1,0 +1,2074 @@
+{
+  "_about": "Master list for the Mumbai Experiences app. Add new items at the end of 'items'. Fields: name, category (treks|hills|beaches|adventure|city|nature|cafes), area, distanceKm (from central Mumbai, approx), difficulty (Easy|Moderate|Difficult|null), duration, season (e.g. 'Oct-Feb', 'All year'), tags, notes, link, getThere, cost (rough per person), fee (free|paid). Unknown values: null.",
+  "categories": [
+    {
+      "id": "treks",
+      "label": "Treks"
+    },
+    {
+      "id": "hills",
+      "label": "Hill Stations & Getaways"
+    },
+    {
+      "id": "beaches",
+      "label": "Beach Getaways"
+    },
+    {
+      "id": "adventure",
+      "label": "Adventure Activities"
+    },
+    {
+      "id": "city",
+      "label": "In Mumbai: Tours, Cycling & Walks"
+    },
+    {
+      "id": "nature",
+      "label": "In Mumbai: Nature & Wildlife"
+    },
+    {
+      "id": "cafes",
+      "label": "Cafes"
+    }
+  ],
+  "items": [
+    {
+      "name": "Kalsubai Peak",
+      "category": "treks",
+      "area": "Bari, Igatpuri",
+      "distanceKm": 160,
+      "difficulty": "Moderate",
+      "duration": "1 day (5-6 hrs)",
+      "season": "Jun-Feb",
+      "tags": [
+        "highest peak",
+        "monsoon",
+        "night trek"
+      ],
+      "notes": "Highest peak in Maharashtra (~5,400 ft). Ladders near the top.",
+      "link": "https://indiahikes.com/documented-trek/kalsubai-peak-trek",
+      "getThere": "CR to Kasara or Igatpuri, then shared jeep to Bari village",
+      "cost": "₹500-900 DIY; ₹1,200-1,800 with operator",
+      "fee": "free"
+    },
+    {
+      "name": "Harishchandragad",
+      "category": "treks",
+      "area": "Khireshwar / Pachnai, Malshej",
+      "distanceKm": 170,
+      "difficulty": "Moderate",
+      "duration": "1-2 days",
+      "season": "Jun-Feb",
+      "tags": [
+        "konkan kada",
+        "camping",
+        "caves"
+      ],
+      "notes": "Konkan Kada cliff and Kedareshwar cave temple. Ratings range easy to hard depending on route.",
+      "link": "https://indiahikes.com/documented-trek/harishchandragad-trek",
+      "getThere": "CR to Kalyan, MSRTC bus to Khubi Phata/Malshej, jeep to Khireshwar",
+      "cost": "₹700-1,200 DIY; ₹1,800-2,800 with operator",
+      "fee": "free"
+    },
+    {
+      "name": "Rajmachi",
+      "category": "treks",
+      "area": "Lonavala / Karjat",
+      "distanceKm": 90,
+      "difficulty": "Easy",
+      "duration": "1-2 days",
+      "season": "Jun-Feb",
+      "tags": [
+        "fireflies",
+        "twin forts",
+        "monsoon"
+      ],
+      "notes": "Easy from Lonavala side, harder from Kondivade (Karjat). Firefly season in May-June.",
+      "link": "https://indiahikes.com/documented-trek/rajmachi-trek",
+      "getThere": "CR to Lonavala (easy route) or Karjat then rickshaw to Kondivade",
+      "cost": "₹400-800 DIY; ₹1,200-2,000 with camping",
+      "fee": "free"
+    },
+    {
+      "name": "Kalavantin Durg",
+      "category": "treks",
+      "area": "Thakurwadi, Panvel",
+      "distanceKm": 55,
+      "difficulty": "Moderate",
+      "duration": "1 day (6-8 hrs)",
+      "season": "Oct-Feb",
+      "tags": [
+        "rock-cut steps",
+        "exposure",
+        "thrill"
+      ],
+      "notes": "Steep rock-cut steps with exposure; avoid in heavy rain.",
+      "link": "https://indiahikes.com/documented-trek/kalavantin-durg-trek",
+      "getThere": "CR/Harbour to Panvel, rickshaw or bus to Thakurwadi",
+      "cost": "₹400-700 DIY; ₹1,000-1,500 with operator",
+      "fee": "free"
+    },
+    {
+      "name": "Harihar Fort",
+      "category": "treks",
+      "area": "Nirgudpada, Nashik",
+      "distanceKm": 190,
+      "difficulty": "Moderate",
+      "duration": "1 day",
+      "season": "Jul-Feb",
+      "tags": [
+        "vertical steps",
+        "iconic"
+      ],
+      "notes": "Famous near-vertical rock-cut staircase.",
+      "link": "https://indiahikes.com/documented-trek/harihar-fort-trek",
+      "getThere": "CR to Igatpuri or Nashik Road, cab to Nirgudpada",
+      "cost": "₹800-1,400 DIY; ₹1,800-2,500 with operator",
+      "fee": "free"
+    },
+    {
+      "name": "Karnala Fort",
+      "category": "treks",
+      "area": "Karnala Bird Sanctuary, Panvel",
+      "distanceKm": 60,
+      "difficulty": "Easy",
+      "duration": "Half day",
+      "season": "Jun-Feb",
+      "tags": [
+        "beginner",
+        "birding"
+      ],
+      "notes": "Inside a bird sanctuary; good first trek.",
+      "link": "https://indiahikes.com/documented-trek/karnala-fort-trek",
+      "getThere": "Harbour/CR to Panvel, bus or rickshaw to Karnala sanctuary gate",
+      "cost": "₹300-500 incl. sanctuary entry",
+      "fee": "paid"
+    },
+    {
+      "name": "Ransai Forest Trail",
+      "category": "treks",
+      "area": "Karnala, Panvel",
+      "distanceKm": 60,
+      "difficulty": "Easy",
+      "duration": "1 day",
+      "season": "Jun-Feb",
+      "tags": [
+        "offbeat",
+        "forest"
+      ],
+      "notes": "Forests and meadows to the Karnala Thumb viewpoint.",
+      "link": "https://indiahikes.com/documented-trek/ransai-forest-trail",
+      "getThere": "Harbour/CR to Panvel, rickshaw towards Karnala",
+      "cost": "₹300-500",
+      "fee": "free"
+    },
+    {
+      "name": "Gaimukh-Kanheri Caves Jungle Trail",
+      "category": "treks",
+      "area": "Sanjay Gandhi National Park, Borivali",
+      "distanceKm": 30,
+      "difficulty": "Easy",
+      "duration": "Half day",
+      "season": "Jun-Feb",
+      "tags": [
+        "in the city",
+        "caves"
+      ],
+      "notes": "Forest trail inside Mumbai city limits.",
+      "link": "https://indiahikes.com/documented-trek/gaimukh-kanheri-caves",
+      "getThere": "WR to Borivali, walk to SGNP gate",
+      "cost": "₹100-300 incl. park entry",
+      "fee": "paid"
+    },
+    {
+      "name": "Peb Fort (Vikatgad)",
+      "category": "treks",
+      "area": "Neral / Matheran",
+      "distanceKm": 70,
+      "difficulty": "Moderate",
+      "duration": "1 day",
+      "season": "Jun-Feb",
+      "tags": [
+        "ladder",
+        "matheran"
+      ],
+      "notes": "Can be combined with a walk up to Matheran.",
+      "link": "https://indiahikes.com/documented-trek/peb-fort-trek-vikatgad",
+      "getThere": "CR to Neral, walk to base",
+      "cost": "₹200-400 DIY",
+      "fee": "free"
+    },
+    {
+      "name": "Garbett Plateau",
+      "category": "treks",
+      "area": "Bhivpuri / Matheran",
+      "distanceKm": 85,
+      "difficulty": "Moderate",
+      "duration": "1 day",
+      "season": "Jun-Nov",
+      "tags": [
+        "plateau",
+        "monsoon"
+      ],
+      "notes": "Paddy fields to a wide grassland plateau.",
+      "link": "https://indiahikes.com/documented-trek/garbett-plateau-trek",
+      "getThere": "CR to Bhivpuri Road, rickshaw to base",
+      "cost": "₹250-500 DIY",
+      "fee": "free"
+    },
+    {
+      "name": "Nagphani (Duke's Nose)",
+      "category": "treks",
+      "area": "Khandala",
+      "distanceKm": 85,
+      "difficulty": "Easy",
+      "duration": "Half day",
+      "season": "Jun-Feb",
+      "tags": [
+        "cliff",
+        "views"
+      ],
+      "notes": "Easy hike to a striking cliff near Lonavala.",
+      "link": "https://indiahikes.com/documented-trek/nagphani-trek-mumbai",
+      "getThere": "CR to Khandala or Lonavala, rickshaw to INS Shivaji gate",
+      "cost": "₹300-600 DIY",
+      "fee": "free"
+    },
+    {
+      "name": "Visapur Fort",
+      "category": "treks",
+      "area": "Malavli, Lonavala",
+      "distanceKm": 100,
+      "difficulty": "Moderate",
+      "duration": "1 day",
+      "season": "Jun-Feb",
+      "tags": [
+        "waterfall steps",
+        "monsoon"
+      ],
+      "notes": "Lohagad's twin; monsoon water-staircase route.",
+      "link": "https://indiahikes.com/documented-trek/visapur-fort-trek",
+      "getThere": "CR to Malavli (Lonavala local from Pune side) or Lonavala, rickshaw to Bhaje",
+      "cost": "₹400-700 DIY",
+      "fee": "free"
+    },
+    {
+      "name": "Kothaligad (Peth)",
+      "category": "treks",
+      "area": "Ambivali, Karjat",
+      "distanceKm": 85,
+      "difficulty": "Easy",
+      "duration": "1 day",
+      "season": "Jun-Feb",
+      "tags": [
+        "rock-cut tunnel",
+        "history"
+      ],
+      "notes": "Spiral staircase cut inside the rock.",
+      "link": "https://indiahikes.com/documented-trek/kothaligad-peth-fort-trek",
+      "getThere": "CR to Karjat, shared jeep to Ambivali",
+      "cost": "₹300-600 DIY",
+      "fee": "free"
+    },
+    {
+      "name": "Irshalgad",
+      "category": "treks",
+      "area": "Chowk, Panvel",
+      "distanceKm": 70,
+      "difficulty": "Easy",
+      "duration": "1 day",
+      "season": "Oct-Feb",
+      "tags": [
+        "pinnacle"
+      ],
+      "notes": "Indiahikes rates it easy but calls it challenging; final section needs care.",
+      "link": "https://indiahikes.com/documented-trek/irshalgad-trek",
+      "getThere": "CR to Karjat or Panvel, bus to Chowk",
+      "cost": "₹300-600 DIY",
+      "fee": "free"
+    },
+    {
+      "name": "Mahuli Fort",
+      "category": "treks",
+      "area": "Asangaon, Shahapur",
+      "distanceKm": 90,
+      "difficulty": "Easy",
+      "duration": "1 day",
+      "season": "Jun-Feb",
+      "tags": [
+        "rock climbing",
+        "pinnacles"
+      ],
+      "notes": "Highest point in Thane district; popular with climbers.",
+      "link": "https://indiahikes.com/documented-trek/mahuli-trek",
+      "getThere": "CR to Asangaon, rickshaw to Mahuli village",
+      "cost": "₹250-500 DIY",
+      "fee": "free"
+    },
+    {
+      "name": "Takmak Fort",
+      "category": "treks",
+      "area": "Saphale, Palghar",
+      "distanceKm": 90,
+      "difficulty": "Easy",
+      "duration": "1 day",
+      "season": "Jun-Feb",
+      "tags": [
+        "hidden gem"
+      ],
+      "notes": "Uncrowded trek north of Mumbai.",
+      "link": "https://indiahikes.com/documented-trek/takmak-fort-trek",
+      "getThere": "WR to Saphale, rickshaw to base village",
+      "cost": "₹300-500 DIY",
+      "fee": "free"
+    },
+    {
+      "name": "Kamandurg",
+      "category": "treks",
+      "area": "Vasai",
+      "distanceKm": 60,
+      "difficulty": "Moderate",
+      "duration": "1 day",
+      "season": "Jun-Feb",
+      "tags": [
+        "close to city"
+      ],
+      "notes": null,
+      "link": "https://indiahikes.com/documented-trek/kamandurg-trek",
+      "getThere": "WR to Vasai Road or Naigaon, rickshaw to base",
+      "cost": "₹200-400 DIY",
+      "fee": "free"
+    },
+    {
+      "name": "Arnala Fort",
+      "category": "treks",
+      "area": "Arnala, Virar",
+      "distanceKm": 70,
+      "difficulty": "Easy",
+      "duration": "Half day",
+      "season": "Oct-Mar",
+      "tags": [
+        "sea fort",
+        "boat"
+      ],
+      "notes": "Island sea fort reached by a short boat ride.",
+      "link": "https://indiahikes.com/documented-trek/arnala-fort-trek",
+      "getThere": "WR to Virar, bus to Arnala jetty, boat across",
+      "cost": "₹200-400 incl. boat",
+      "fee": "free"
+    },
+    {
+      "name": "Gorakhgad",
+      "category": "treks",
+      "area": "Dehri, Murbad",
+      "distanceKm": 110,
+      "difficulty": "Moderate",
+      "duration": "1 day",
+      "season": "Oct-Feb",
+      "tags": [
+        "rock-cut steps",
+        "caves"
+      ],
+      "notes": null,
+      "link": "https://indiahikes.com/documented-trek/gorakhgad-trek",
+      "getThere": "CR to Kalyan, bus to Murbad, jeep to Dehri",
+      "cost": "₹400-700 DIY",
+      "fee": "free"
+    },
+    {
+      "name": "Siddhgad-Bhimashankar",
+      "category": "treks",
+      "area": "Murbad",
+      "distanceKm": 120,
+      "difficulty": "Moderate",
+      "duration": "2 days",
+      "season": "Jun-Feb",
+      "tags": [
+        "multi-day",
+        "forest"
+      ],
+      "notes": null,
+      "link": "https://indiahikes.com/documented-trek/siddhgad-bhimashankar-trek",
+      "getThere": "CR to Kalyan, bus to Murbad, jeep to Narivali",
+      "cost": "₹800-1,500 DIY; ₹2,000-3,000 with operator",
+      "fee": "free"
+    },
+    {
+      "name": "Bhimashankar",
+      "category": "treks",
+      "area": "Khandas, Karjat",
+      "distanceKm": 110,
+      "difficulty": "Moderate",
+      "duration": "1-2 days",
+      "season": "Jun-Feb",
+      "tags": [
+        "wildlife sanctuary",
+        "jyotirlinga"
+      ],
+      "notes": "Through Bhimashankar Wildlife Sanctuary.",
+      "link": "https://indiahikes.com/documented-trek/bhimashankar-trek",
+      "getThere": "CR to Karjat or Neral, jeep to Khandas",
+      "cost": "₹600-1,000 DIY; ₹1,500-2,500 with operator",
+      "fee": "free"
+    },
+    {
+      "name": "Lonavala-Bhimashankar",
+      "category": "treks",
+      "area": "Lonavala",
+      "distanceKm": 90,
+      "difficulty": "Moderate",
+      "duration": "2-3 days",
+      "season": "Oct-Feb",
+      "tags": [
+        "multi-day"
+      ],
+      "notes": null,
+      "link": "https://indiahikes.com/documented-trek/lonavala-bhimashankar-trek",
+      "getThere": "CR to Lonavala",
+      "cost": "₹1,500-3,000 (multi-day, operator recommended)",
+      "fee": "paid"
+    },
+    {
+      "name": "Sudhagad Fort",
+      "category": "treks",
+      "area": "Pali, Raigad",
+      "distanceKm": 120,
+      "difficulty": "Easy",
+      "duration": "1-2 days",
+      "season": "Jun-Feb",
+      "tags": [
+        "camping"
+      ],
+      "notes": null,
+      "link": "https://indiahikes.com/documented-trek/sudhagad-fort-trek",
+      "getThere": "CR to Khopoli or Nagothane, bus to Pali",
+      "cost": "₹500-900 DIY",
+      "fee": "free"
+    },
+    {
+      "name": "Sagargad",
+      "category": "treks",
+      "area": "Alibaug",
+      "distanceKm": 110,
+      "difficulty": "Moderate",
+      "duration": "1 day",
+      "season": "Jun-Feb",
+      "tags": [
+        "combine with beach"
+      ],
+      "notes": null,
+      "link": "https://indiahikes.com/documented-trek/sagargad-trek",
+      "getThere": "Ferry Gateway to Mandwa, bus to Alibaug, rickshaw to Khandale",
+      "cost": "₹500-800 DIY",
+      "fee": "free"
+    },
+    {
+      "name": "Tandulwadi",
+      "category": "treks",
+      "area": "Safale, Palghar",
+      "distanceKm": 90,
+      "difficulty": "Moderate",
+      "duration": "1 day",
+      "season": "Jun-Feb",
+      "tags": [],
+      "notes": null,
+      "link": "https://indiahikes.com/documented-trek/tandulwadi-trek",
+      "getThere": "WR to Saphale, rickshaw to base",
+      "cost": "₹250-450 DIY",
+      "fee": "free"
+    },
+    {
+      "name": "Ghangad Fort",
+      "category": "treks",
+      "area": "Ekole, Mulshi",
+      "distanceKm": 150,
+      "difficulty": "Easy",
+      "duration": "1 day",
+      "season": "Jun-Feb",
+      "tags": [
+        "beginner"
+      ],
+      "notes": null,
+      "link": "https://indiahikes.com/documented-trek/the-complete-guide-to-ghangad-fort-trek",
+      "getThere": "CR to Lonavala, bus towards Ambavane/Ekole (car easier)",
+      "cost": "₹600-1,000 DIY",
+      "fee": "free"
+    },
+    {
+      "name": "Devkund Waterfall",
+      "category": "treks",
+      "area": "Bhira, Tamhini",
+      "distanceKm": 150,
+      "difficulty": "Easy",
+      "duration": "1 day",
+      "season": "Sep-Feb",
+      "tags": [
+        "waterfall",
+        "plunge pool"
+      ],
+      "notes": "Access is often restricted in peak monsoon; check before going.",
+      "link": "https://indiahikes.com/documented-trek/devkund-waterfall-trek",
+      "getThere": "CR to Mangaon (Konkan line) or road to Bhira; usually by operator",
+      "cost": "₹1,000-1,800 with operator",
+      "fee": "paid"
+    },
+    {
+      "name": "Andharban",
+      "category": "treks",
+      "area": "Tamhini Ghat",
+      "distanceKm": 180,
+      "difficulty": "Easy",
+      "duration": "1 day",
+      "season": "Jun-Sep",
+      "tags": [
+        "dense forest",
+        "monsoon"
+      ],
+      "notes": "Best in monsoon.",
+      "link": "https://indiahikes.com/documented-trek/andharban-trek",
+      "getThere": "Road via Pune/Tamhini; best with an operator (one-way trail)",
+      "cost": "₹1,200-2,000 with operator",
+      "fee": "paid"
+    },
+    {
+      "name": "Ahupe Ghat",
+      "category": "treks",
+      "area": "Bhimashankar region",
+      "distanceKm": 150,
+      "difficulty": "Moderate",
+      "duration": "1-2 days",
+      "season": "Jun-Feb",
+      "tags": [],
+      "notes": null,
+      "link": "https://indiahikes.com/documented-trek/ahupe-ghat-trek",
+      "getThere": "CR to Kalyan, bus to Murbad, jeep to Khopivali",
+      "cost": "₹800-1,500 DIY",
+      "fee": "free"
+    },
+    {
+      "name": "Durg Dhakoba",
+      "category": "treks",
+      "area": "Junnar",
+      "distanceKm": 150,
+      "difficulty": null,
+      "duration": "1 day",
+      "season": "Jun-Feb",
+      "tags": [
+        "offbeat"
+      ],
+      "notes": null,
+      "link": "https://indiahikes.com/documented-trek/durg-dhakoba-trek",
+      "getThere": "CR to Kalyan, bus via Malshej to Junnar side",
+      "cost": "₹800-1,200 DIY",
+      "fee": "free"
+    },
+    {
+      "name": "Sindola Fort",
+      "category": "treks",
+      "area": "Malshej Ghat",
+      "distanceKm": 140,
+      "difficulty": "Easy",
+      "duration": "1 day",
+      "season": "Jun-Feb",
+      "tags": [
+        "unexplored"
+      ],
+      "notes": null,
+      "link": "https://indiahikes.com/documented-trek/sindola-fort-trek",
+      "getThere": "CR to Kalyan, bus to Malshej Ghat",
+      "cost": "₹400-700 DIY",
+      "fee": "free"
+    },
+    {
+      "name": "Balwantgad",
+      "category": "treks",
+      "area": "Kalsubai range",
+      "distanceKm": 160,
+      "difficulty": "Easy",
+      "duration": "1 day",
+      "season": "Jun-Feb",
+      "tags": [],
+      "notes": "Watchtower of Kalsubai peak.",
+      "link": "https://indiahikes.com/documented-trek/balwantgad-trek",
+      "getThere": "CR to Kasara or Igatpuri, jeep towards Bari",
+      "cost": "₹500-900 DIY",
+      "fee": "free"
+    },
+    {
+      "name": "Ratangad",
+      "category": "treks",
+      "area": "Ratanwadi, Bhandardara",
+      "distanceKm": 180,
+      "difficulty": "Moderate",
+      "duration": "1-2 days",
+      "season": "Jun-Feb",
+      "tags": [
+        "camping",
+        "fireflies"
+      ],
+      "notes": "Pairs well with Bhandardara lake stay.",
+      "link": "https://indiahikes.com/documented-trek/ratangad-trek",
+      "getThere": "CR to Kasara or Igatpuri, jeep to Ratanwadi via Bhandardara",
+      "cost": "₹800-1,300 DIY; ₹1,500-2,500 with operator",
+      "fee": "free"
+    },
+    {
+      "name": "Alang Madan Kulang (AMK)",
+      "category": "treks",
+      "area": "Igatpuri",
+      "distanceKm": 170,
+      "difficulty": "Difficult",
+      "duration": "2-3 days",
+      "season": "Oct-Feb",
+      "tags": [
+        "technical",
+        "rappelling"
+      ],
+      "notes": "Toughest trek in the Sahyadris; needs technical gear and an experienced group.",
+      "link": "https://indiahikes.com/documented-trek/alang-madan-kulang-trek",
+      "getThere": "CR to Kasara, jeep to Ambewadi; operator strongly recommended",
+      "cost": "₹3,500-6,000 with operator (technical gear)",
+      "fee": "paid"
+    },
+    {
+      "name": "Kavnai Fort",
+      "category": "treks",
+      "area": "Igatpuri",
+      "distanceKm": 170,
+      "difficulty": "Easy",
+      "duration": "Half day",
+      "season": "Jun-Sep",
+      "tags": [
+        "beginner",
+        "monsoon"
+      ],
+      "notes": null,
+      "link": "https://indiahikes.com/documented-trek/kavnai-fort-trek",
+      "getThere": "CR to Igatpuri, rickshaw/jeep to Kavnai village",
+      "cost": "₹400-700 DIY",
+      "fee": "free"
+    },
+    {
+      "name": "Anjaneri Fort",
+      "category": "treks",
+      "area": "Trimbakeshwar, Nashik",
+      "distanceKm": 180,
+      "difficulty": "Easy",
+      "duration": "1 day",
+      "season": "Jun-Feb",
+      "tags": [
+        "mythology"
+      ],
+      "notes": "Said to be the birthplace of Hanuman.",
+      "link": "https://indiahikes.com/documented-trek/anjaneri-fort-trek",
+      "getThere": "CR to Nashik Road, bus to Trimbakeshwar road",
+      "cost": "₹800-1,200 DIY",
+      "fee": "free"
+    },
+    {
+      "name": "Dhodap Fort",
+      "category": "treks",
+      "area": "Nashik",
+      "distanceKm": 250,
+      "difficulty": "Moderate",
+      "duration": "1-2 days",
+      "season": "Oct-Feb",
+      "tags": [],
+      "notes": "Second highest fort in Maharashtra.",
+      "link": "https://indiahikes.com/documented-trek/dhodap-fort-trek",
+      "getThere": "CR to Nashik Road, bus to Vadbari/Hatti",
+      "cost": "₹1,000-1,600 DIY",
+      "fee": "free"
+    },
+    {
+      "name": "Markandeya Fort",
+      "category": "treks",
+      "area": "Kalwan, Nashik",
+      "distanceKm": 240,
+      "difficulty": "Moderate",
+      "duration": "1 day",
+      "season": "Oct-Feb",
+      "tags": [],
+      "notes": null,
+      "link": "https://indiahikes.com/documented-trek/markandeya-fort-trek",
+      "getThere": "CR to Nashik Road, bus to Kalwan/Mulane",
+      "cost": "₹1,000-1,600 DIY",
+      "fee": "free"
+    },
+    {
+      "name": "Salher-Salota",
+      "category": "treks",
+      "area": "Baglan, Nashik",
+      "distanceKm": 300,
+      "difficulty": "Moderate",
+      "duration": "2 days",
+      "season": "Oct-Feb",
+      "tags": [
+        "highest fort"
+      ],
+      "notes": "Highest fort in Maharashtra.",
+      "link": "https://indiahikes.com/documented-trek/salher-salota-fort-trek",
+      "getThere": "CR to Nashik Road, bus to Satana then Waghambe",
+      "cost": "₹1,500-2,500 DIY",
+      "fee": "free"
+    },
+    {
+      "name": "Lingana-Raigad",
+      "category": "treks",
+      "area": "Mahad / Velha",
+      "distanceKm": 220,
+      "difficulty": "Difficult",
+      "duration": "2 days",
+      "season": "Oct-Feb",
+      "tags": [
+        "technical"
+      ],
+      "notes": null,
+      "link": "https://indiahikes.com/documented-trek/lingana-raigad-trek",
+      "getThere": "Road to Mahad/Pane; operator recommended",
+      "cost": "₹3,000-5,000 with operator",
+      "fee": "paid"
+    },
+    {
+      "name": "Tavli",
+      "category": "treks",
+      "area": null,
+      "distanceKm": null,
+      "difficulty": "Difficult",
+      "duration": null,
+      "season": null,
+      "tags": [],
+      "notes": null,
+      "link": "https://indiahikes.com/documented-trek/tavli-trek",
+      "getThere": "Check trek page",
+      "cost": null,
+      "fee": "free"
+    },
+    {
+      "name": "Sinhagad Fort",
+      "category": "treks",
+      "area": "Pune",
+      "distanceKm": 180,
+      "difficulty": "Easy",
+      "duration": "Half day",
+      "season": "All year",
+      "tags": [
+        "pune"
+      ],
+      "notes": null,
+      "link": "https://indiahikes.com/documented-trek/sinhagad-fort-trek",
+      "getThere": "Train to Pune, bus/cab to Sinhagad base",
+      "cost": "₹800-1,200 DIY",
+      "fee": "free"
+    },
+    {
+      "name": "Torna Fort",
+      "category": "treks",
+      "area": "Velhe, Pune",
+      "distanceKm": 210,
+      "difficulty": "Moderate",
+      "duration": "1 day",
+      "season": "Jun-Feb",
+      "tags": [
+        "pune"
+      ],
+      "notes": "Highest hill fort in Pune district.",
+      "link": "https://indiahikes.com/documented-trek/torna-fort-tek",
+      "getThere": "Train to Pune, bus to Velhe",
+      "cost": "₹900-1,400 DIY",
+      "fee": "free"
+    },
+    {
+      "name": "Rohida (Vichitragad)",
+      "category": "treks",
+      "area": "Bhor, Pune",
+      "distanceKm": 220,
+      "difficulty": "Easy",
+      "duration": "1 day",
+      "season": "Jun-Feb",
+      "tags": [
+        "pune"
+      ],
+      "notes": null,
+      "link": "https://indiahikes.com/documented-trek/rohida-vichitragad-trek",
+      "getThere": "Train to Pune, bus to Bhor",
+      "cost": "₹900-1,400 DIY",
+      "fee": "free"
+    },
+    {
+      "name": "Kamalgad Fort",
+      "category": "treks",
+      "area": "Wai, Satara",
+      "distanceKm": 250,
+      "difficulty": "Moderate",
+      "duration": "1 day",
+      "season": "Oct-Feb",
+      "tags": [
+        "offbeat"
+      ],
+      "notes": null,
+      "link": "https://indiahikes.com/documented-trek/kamalgad-fort-trek",
+      "getThere": "Train to Pune or bus to Wai",
+      "cost": "₹1,200-2,000 DIY",
+      "fee": "free"
+    },
+    {
+      "name": "Kamalgad-Koleshwar",
+      "category": "treks",
+      "area": "Wai, Satara",
+      "distanceKm": 250,
+      "difficulty": "Moderate",
+      "duration": "2 days",
+      "season": "Oct-Feb",
+      "tags": [
+        "plateaus"
+      ],
+      "notes": null,
+      "link": "https://indiahikes.com/documented-trek/kamalgad-koleshwar-trek",
+      "getThere": "Bus to Wai, local transport to base",
+      "cost": "₹1,500-2,500 DIY",
+      "fee": "free"
+    },
+    {
+      "name": "Madhu Makrandgad",
+      "category": "treks",
+      "area": "Mahabaleshwar",
+      "distanceKm": 260,
+      "difficulty": "Easy",
+      "duration": "1 day",
+      "season": "Oct-Feb",
+      "tags": [],
+      "notes": null,
+      "link": "https://indiahikes.com/documented-trek/madhu-makrandgad-trek",
+      "getThere": "Bus to Mahabaleshwar, jeep to Hatlot",
+      "cost": "₹1,500-2,500 DIY",
+      "fee": "free"
+    },
+    {
+      "name": "Arthur Seat - Chandragad",
+      "category": "treks",
+      "area": "Mahabaleshwar",
+      "distanceKm": 260,
+      "difficulty": "Moderate",
+      "duration": "1 day",
+      "season": "Oct-Feb",
+      "tags": [],
+      "notes": null,
+      "link": "https://indiahikes.com/documented-trek/arthur-seat---chandragad-trek",
+      "getThere": "Bus to Mahabaleshwar",
+      "cost": "₹1,500-2,500 DIY",
+      "fee": "free"
+    },
+    {
+      "name": "Chandan Vandan",
+      "category": "treks",
+      "area": "Satara",
+      "distanceKm": 250,
+      "difficulty": "Easy",
+      "duration": "1 day",
+      "season": "Oct-Feb",
+      "tags": [],
+      "notes": null,
+      "link": "https://indiahikes.com/documented-trek/chandan-vandan-trek",
+      "getThere": "Train/bus to Satara",
+      "cost": "₹1,200-2,000 DIY",
+      "fee": "free"
+    },
+    {
+      "name": "Umberkhind",
+      "category": "treks",
+      "area": "Khopoli / Pali",
+      "distanceKm": 100,
+      "difficulty": "Moderate",
+      "duration": "1 day",
+      "season": "Jun-Feb",
+      "tags": [
+        "history",
+        "battlefield"
+      ],
+      "notes": null,
+      "link": "https://indiahikes.com/documented-trek/umberkhind-trek",
+      "getThere": "CR to Khopoli, rickshaw to Chavani village",
+      "cost": "₹400-700 DIY",
+      "fee": "free"
+    },
+    {
+      "name": "Bhoot Bangla",
+      "category": "treks",
+      "area": null,
+      "distanceKm": null,
+      "difficulty": "Easy",
+      "duration": null,
+      "season": null,
+      "tags": [],
+      "notes": null,
+      "link": "https://indiahikes.com/documented-trek/bhoot-bangla-trek",
+      "getThere": "Check trek page",
+      "cost": null,
+      "fee": "free"
+    },
+    {
+      "name": "Panhala to Pawankhind",
+      "category": "treks",
+      "area": "Kolhapur",
+      "distanceKm": 390,
+      "difficulty": "Moderate",
+      "duration": "2 days",
+      "season": "Jun-Sep",
+      "tags": [
+        "history",
+        "long trip"
+      ],
+      "notes": "Historic route; needs a long weekend.",
+      "link": "https://indiahikes.com/documented-trek/panhala-to-pawankhind-trek",
+      "getThere": "Overnight train to Kolhapur (Mahalaxmi/Koyna Express)",
+      "cost": "₹3,000-5,000 with operator",
+      "fee": "paid"
+    },
+    {
+      "name": "Lonar Crater Lake",
+      "category": "treks",
+      "area": "Buldhana",
+      "distanceKm": 500,
+      "difficulty": "Easy",
+      "duration": "1 day + travel",
+      "season": "Oct-Feb",
+      "tags": [
+        "crater",
+        "long trip"
+      ],
+      "notes": "Meteor-impact crater lake; overnight travel.",
+      "link": "https://indiahikes.com/documented-trek/lonar-crater-lake-trek",
+      "getThere": "Overnight train to Jalna or Aurangabad, bus to Lonar",
+      "cost": "₹2,500-4,000 DIY",
+      "fee": "free"
+    },
+    {
+      "name": "Lonavala & Khandala",
+      "category": "hills",
+      "area": "Pune district",
+      "distanceKm": 90,
+      "difficulty": null,
+      "duration": "1-2 days",
+      "season": "Jun-Feb",
+      "tags": [
+        "monsoon",
+        "easy access"
+      ],
+      "notes": "Most convenient getaway; base for Rajmachi, Visapur, Lohagad, Duke's Nose.",
+      "link": null,
+      "getThere": "CR to Lonavala (or Deccan/Intercity express)",
+      "cost": "₹1,500-4,000 for 1 night",
+      "fee": "paid"
+    },
+    {
+      "name": "Matheran",
+      "category": "hills",
+      "area": "Raigad",
+      "distanceKm": 100,
+      "difficulty": null,
+      "duration": "1-2 days",
+      "season": "Oct-May",
+      "tags": [
+        "car-free",
+        "toy train"
+      ],
+      "notes": "Asia's only automobile-free hill station; toy train from Neral.",
+      "link": null,
+      "getThere": "CR to Neral, toy train or shared taxi to Dasturi",
+      "cost": "₹1,500-4,000 for 1 night; ₹50-100 entry",
+      "fee": "paid"
+    },
+    {
+      "name": "Igatpuri",
+      "category": "hills",
+      "area": "Nashik",
+      "distanceKm": 120,
+      "difficulty": null,
+      "duration": "1-2 days",
+      "season": "Jun-Feb",
+      "tags": [
+        "vipassana",
+        "trek base"
+      ],
+      "notes": "Base for Kalsubai, AMK, Kavnai.",
+      "link": null,
+      "getThere": "CR to Igatpuri (Kasara local + change, or express)",
+      "cost": "₹1,500-4,000 for 1 night",
+      "fee": "paid"
+    },
+    {
+      "name": "Bhandardara",
+      "category": "hills",
+      "area": "Ahmednagar",
+      "distanceKm": 165,
+      "difficulty": null,
+      "duration": "2 days",
+      "season": "Jun-Feb",
+      "tags": [
+        "lake camping",
+        "fireflies",
+        "stargazing"
+      ],
+      "notes": "Arthur Lake, Randha Falls, Ratangad; firefly festival in May-June.",
+      "link": null,
+      "getThere": "CR to Igatpuri or Kasara, cab to Shendi",
+      "cost": "₹2,000-5,000 for 1 night",
+      "fee": "paid"
+    },
+    {
+      "name": "Malshej Ghat",
+      "category": "hills",
+      "area": "Pune district",
+      "distanceKm": 130,
+      "difficulty": null,
+      "duration": "1 day",
+      "season": "Jul-Sep",
+      "tags": [
+        "monsoon",
+        "waterfalls",
+        "flamingos"
+      ],
+      "notes": "Best as a monsoon drive.",
+      "link": null,
+      "getThere": "CR to Kalyan, MSRTC bus to Malshej",
+      "cost": "₹500-1,000 day trip",
+      "fee": "free"
+    },
+    {
+      "name": "Karjat",
+      "category": "hills",
+      "area": "Raigad",
+      "distanceKm": 65,
+      "difficulty": null,
+      "duration": "1-2 days",
+      "season": "Jun-Feb",
+      "tags": [
+        "farm stays",
+        "rappelling"
+      ],
+      "notes": "Farm stays, waterfall rappelling, many trek bases.",
+      "link": null,
+      "getThere": "CR to Karjat",
+      "cost": "₹1,500-4,000 for a farm stay",
+      "fee": "paid"
+    },
+    {
+      "name": "Panchgani",
+      "category": "hills",
+      "area": "Satara",
+      "distanceKm": 245,
+      "difficulty": null,
+      "duration": "2-3 days",
+      "season": "All year",
+      "tags": [
+        "table land",
+        "paragliding"
+      ],
+      "notes": "Pair with Mahabaleshwar.",
+      "link": null,
+      "getThere": "Bus via Pune/Wai (no direct train)",
+      "cost": "₹4,000-8,000 for 2 nights",
+      "fee": "paid"
+    },
+    {
+      "name": "Mahabaleshwar",
+      "category": "hills",
+      "area": "Satara",
+      "distanceKm": 260,
+      "difficulty": null,
+      "duration": "2-3 days",
+      "season": "Oct-Jun",
+      "tags": [
+        "strawberries",
+        "viewpoints"
+      ],
+      "notes": "Strawberry season Dec-Mar.",
+      "link": null,
+      "getThere": "Bus via Pune/Wai (no direct train)",
+      "cost": "₹4,000-8,000 for 2 nights",
+      "fee": "paid"
+    },
+    {
+      "name": "Lavasa",
+      "category": "hills",
+      "area": "Pune district",
+      "distanceKm": 190,
+      "difficulty": null,
+      "duration": "1-2 days",
+      "season": "Jun-Feb",
+      "tags": [
+        "lake town"
+      ],
+      "notes": "Distances quoted online vary; check route.",
+      "link": null,
+      "getThere": "Road via Pune",
+      "cost": "₹3,000-6,000 for 1 night",
+      "fee": "paid"
+    },
+    {
+      "name": "Jawhar",
+      "category": "hills",
+      "area": "Palghar",
+      "distanceKm": 150,
+      "difficulty": null,
+      "duration": "1-2 days",
+      "season": "Jun-Feb",
+      "tags": [
+        "warli art",
+        "offbeat"
+      ],
+      "notes": "Tribal Warli culture, Dabhosa waterfall.",
+      "link": null,
+      "getThere": "WR to Dahanu Road or Palghar, bus to Jawhar",
+      "cost": "₹1,500-3,000 for 1 night",
+      "fee": "paid"
+    },
+    {
+      "name": "Pawna Lake camping",
+      "category": "hills",
+      "area": "Near Lonavala",
+      "distanceKm": 110,
+      "difficulty": null,
+      "duration": "1 night",
+      "season": "Oct-May",
+      "tags": [
+        "camping",
+        "stargazing"
+      ],
+      "notes": "Lakeside tent camping, very popular weekend plan.",
+      "link": null,
+      "getThere": "CR to Lonavala or Kamshet, pickup by campsite",
+      "cost": "₹1,200-2,500 incl. tent, dinner, breakfast",
+      "fee": "paid"
+    },
+    {
+      "name": "Alibaug",
+      "category": "beaches",
+      "area": "Raigad",
+      "distanceKm": 100,
+      "difficulty": null,
+      "duration": "1-2 days",
+      "season": "Nov-Mar",
+      "tags": [
+        "ferry",
+        "forts"
+      ],
+      "notes": "Ferry from Gateway of India to Mandwa; Kolaba fort at low tide.",
+      "link": null,
+      "getThere": "Ferry Gateway of India to Mandwa + included bus to Alibaug",
+      "cost": "₹2,000-5,000 for 1 night",
+      "fee": "paid"
+    },
+    {
+      "name": "Kashid",
+      "category": "beaches",
+      "area": "Raigad",
+      "distanceKm": 130,
+      "difficulty": null,
+      "duration": "1-2 days",
+      "season": "Nov-Mar",
+      "tags": [
+        "white sand",
+        "water sports"
+      ],
+      "notes": "Pair with Alibaug and Murud-Janjira sea fort.",
+      "link": null,
+      "getThere": "Ferry to Mandwa, bus/cab via Alibaug",
+      "cost": "₹2,000-5,000 for 1 night",
+      "fee": "paid"
+    },
+    {
+      "name": "Murud-Janjira",
+      "category": "beaches",
+      "area": "Raigad",
+      "distanceKm": 155,
+      "difficulty": null,
+      "duration": "1 day",
+      "season": "Nov-Mar",
+      "tags": [
+        "sea fort",
+        "history"
+      ],
+      "notes": "Unconquered island fort reached by sailboat.",
+      "link": null,
+      "getThere": "Ferry to Mandwa, bus to Murud, sailboat to fort",
+      "cost": "₹1,000-2,000 day trip",
+      "fee": "paid"
+    },
+    {
+      "name": "Diveagar",
+      "category": "beaches",
+      "area": "Raigad",
+      "distanceKm": 170,
+      "difficulty": null,
+      "duration": "2 days",
+      "season": "Nov-Mar",
+      "tags": [
+        "quiet"
+      ],
+      "notes": "Combine with Srivardhan and Harihareshwar.",
+      "link": null,
+      "getThere": "Road via Mangaon (Konkan rail to Mangaon)",
+      "cost": "₹2,500-5,000 for 1 night",
+      "fee": "paid"
+    },
+    {
+      "name": "Harihareshwar",
+      "category": "beaches",
+      "area": "Raigad",
+      "distanceKm": 195,
+      "difficulty": null,
+      "duration": "2 days",
+      "season": "Nov-Mar",
+      "tags": [
+        "temple",
+        "rock coast"
+      ],
+      "notes": null,
+      "link": null,
+      "getThere": "Road via Mangaon (Konkan rail to Mangaon)",
+      "cost": "₹2,500-5,000 for 1 night",
+      "fee": "paid"
+    },
+    {
+      "name": "Dahanu & Bordi",
+      "category": "beaches",
+      "area": "Palghar",
+      "distanceKm": 136,
+      "difficulty": null,
+      "duration": "1-2 days",
+      "season": "Nov-Mar",
+      "tags": [
+        "chikoo farms",
+        "beach camping"
+      ],
+      "notes": "Chikoo festival held around Jan-Feb.",
+      "link": null,
+      "getThere": "WR to Dahanu Road (local or express)",
+      "cost": "₹1,500-3,500 for 1 night",
+      "fee": "paid"
+    },
+    {
+      "name": "Ganpatipule",
+      "category": "beaches",
+      "area": "Ratnagiri",
+      "distanceKm": 340,
+      "difficulty": null,
+      "duration": "2-3 days",
+      "season": "Oct-Mar",
+      "tags": [
+        "temple",
+        "long weekend"
+      ],
+      "notes": "Overnight train option.",
+      "link": null,
+      "getThere": "Konkan rail to Ratnagiri, bus/cab to Ganpatipule",
+      "cost": "₹4,000-8,000 for 2 nights",
+      "fee": "paid"
+    },
+    {
+      "name": "Tarkarli & Malvan",
+      "category": "beaches",
+      "area": "Sindhudurg",
+      "distanceKm": 500,
+      "difficulty": null,
+      "duration": "3-4 days",
+      "season": "Oct-May",
+      "tags": [
+        "scuba",
+        "snorkelling",
+        "long trip"
+      ],
+      "notes": "Clearest water on the Maharashtra coast; Sindhudurg fort.",
+      "link": null,
+      "getThere": "Konkan rail to Kudal, cab to Malvan",
+      "cost": "₹6,000-12,000 for 3 nights",
+      "fee": "paid"
+    },
+    {
+      "name": "Velas (turtle festival)",
+      "category": "beaches",
+      "area": "Ratnagiri",
+      "distanceKm": 220,
+      "difficulty": null,
+      "duration": "2 days",
+      "season": "Feb-Apr",
+      "tags": [
+        "olive ridley",
+        "homestay"
+      ],
+      "notes": "Watch Olive Ridley turtle hatchlings released at dawn.",
+      "link": null,
+      "getThere": "Road via Mandangad/Bankot; homestays arrange pickup",
+      "cost": "₹2,500-4,000 incl. homestay",
+      "fee": "paid"
+    },
+    {
+      "name": "Paragliding at Kamshet",
+      "category": "adventure",
+      "area": "Kamshet, near Lonavala",
+      "distanceKm": 110,
+      "difficulty": "Easy",
+      "duration": "Half day (tandem) / multi-day (course)",
+      "season": "Oct-May",
+      "tags": [
+        "flying"
+      ],
+      "notes": "Maharashtra's paragliding capital; tandem flights and P1/P2 courses.",
+      "link": "https://www.outlookindia.com/traveller/ot-getaway-guides/kamshet-adrenaline-rush/",
+      "getThere": "CR to Lonavala or Kamshet, operator pickup",
+      "cost": "₹2,500-4,000 tandem; ₹15,000+ course",
+      "fee": "paid"
+    },
+    {
+      "name": "River rafting at Kolad",
+      "category": "adventure",
+      "area": "Kundalika river, Raigad",
+      "distanceKm": 120,
+      "difficulty": "Moderate",
+      "duration": "Half day",
+      "season": "Jun-Sep (dam-release runs year round)",
+      "tags": [
+        "grade II-III",
+        "camping"
+      ],
+      "notes": "~13 km stretch; usually bundled with riverside camping.",
+      "link": null,
+      "getThere": "Konkan rail to Kolad, or bus to Kolad",
+      "cost": "₹1,500-2,500 rafting; ₹3,000+ with camping",
+      "fee": "paid"
+    },
+    {
+      "name": "Scuba & snorkelling at Tarkarli",
+      "category": "adventure",
+      "area": "Malvan, Sindhudurg",
+      "distanceKm": 500,
+      "difficulty": "Easy",
+      "duration": "3 hrs (try dive)",
+      "season": "Oct-May",
+      "tags": [
+        "water",
+        "long trip"
+      ],
+      "notes": "Also MTDC's IISDA scuba institute here.",
+      "link": null,
+      "getThere": "Konkan rail to Kudal, cab to Tarkarli",
+      "cost": "₹2,000-3,500 try-dive",
+      "fee": "paid"
+    },
+    {
+      "name": "Waterfall rappelling, Karjat",
+      "category": "adventure",
+      "area": "Karjat / Bhivpuri",
+      "distanceKm": 70,
+      "difficulty": "Moderate",
+      "duration": "1 day",
+      "season": "Jul-Sep",
+      "tags": [
+        "rappelling",
+        "monsoon"
+      ],
+      "notes": "Operator-run; Bekre and Bhivpuri falls are common spots.",
+      "link": null,
+      "getThere": "CR to Karjat or Bhivpuri Road, operator pickup",
+      "cost": "₹1,200-2,000 with operator",
+      "fee": "paid"
+    },
+    {
+      "name": "Valley crossing / zipline, Sandhan Valley",
+      "category": "adventure",
+      "area": "Samrad, Bhandardara",
+      "distanceKm": 180,
+      "difficulty": "Moderate",
+      "duration": "2 days",
+      "season": "Oct-May",
+      "tags": [
+        "canyon",
+        "rappelling",
+        "camping"
+      ],
+      "notes": "Valley of Shadows canyon walk with rappelling; closed in monsoon.",
+      "link": null,
+      "getThere": "CR to Kasara, operator transport to Samrad",
+      "cost": "₹2,500-4,000 with operator",
+      "fee": "paid"
+    },
+    {
+      "name": "Kayaking & canoeing at Mandwa",
+      "category": "adventure",
+      "area": "Mandwa, Alibaug",
+      "distanceKm": 100,
+      "difficulty": "Easy",
+      "duration": "Half day",
+      "season": "Oct-May",
+      "tags": [
+        "water"
+      ],
+      "notes": "Mentioned by Tripoto / Homegrown.",
+      "link": null,
+      "getThere": "Ferry Gateway of India to Mandwa",
+      "cost": "₹1,000-2,000 + ferry",
+      "fee": "paid"
+    },
+    {
+      "name": "Rock climbing (Mahuli / Belapur walls)",
+      "category": "adventure",
+      "area": "Shahapur / Navi Mumbai",
+      "distanceKm": 90,
+      "difficulty": "Moderate",
+      "duration": "1 day",
+      "season": "Oct-Mar",
+      "tags": [
+        "climbing"
+      ],
+      "notes": "Intro courses run by local climbing clubs; also indoor walls in the city.",
+      "link": null,
+      "getThere": "CR to Asangaon / Harbour to CBD Belapur",
+      "cost": "₹1,000-2,500 intro session",
+      "fee": "paid"
+    },
+    {
+      "name": "Night camping & stargazing",
+      "category": "adventure",
+      "area": "Pawna / Bhandardara / Vaitarna",
+      "distanceKm": 110,
+      "difficulty": "Easy",
+      "duration": "1 night",
+      "season": "Nov-Apr",
+      "tags": [
+        "stargazing",
+        "camping"
+      ],
+      "notes": "New-moon weekends are best.",
+      "link": null,
+      "getThere": "CR to Lonavala/Kasara, campsite pickup",
+      "cost": "₹1,500-3,000 incl. meals & telescope",
+      "fee": "paid"
+    },
+    {
+      "name": "Firefly camping",
+      "category": "adventure",
+      "area": "Purushwadi / Bhandardara / Rajmachi",
+      "distanceKm": 170,
+      "difficulty": "Easy",
+      "duration": "1-2 days",
+      "season": "Late May-mid Jun",
+      "tags": [
+        "seasonal",
+        "fireflies"
+      ],
+      "notes": "Very short window before the monsoon.",
+      "link": null,
+      "getThere": "CR to Kasara or Igatpuri, operator transport",
+      "cost": "₹2,000-3,500 with operator",
+      "fee": "paid"
+    },
+    {
+      "name": "Della Adventure Park",
+      "category": "adventure",
+      "area": "Kunegaon, Lonavala",
+      "distanceKm": 90,
+      "difficulty": "Easy",
+      "duration": "1 day",
+      "season": "All year",
+      "tags": [
+        "bungee",
+        "ATV",
+        "swing"
+      ],
+      "notes": "Many paid activities in one place.",
+      "link": null,
+      "getThere": "CR to Lonavala, cab to Kunegaon",
+      "cost": "₹1,500-5,000 depending on package",
+      "fee": "paid"
+    },
+    {
+      "name": "South Mumbai heritage cycle tour",
+      "category": "city",
+      "area": "Colaba, Fort, Kala Ghoda",
+      "distanceKm": 0,
+      "difficulty": "Easy",
+      "duration": "2.5-3 hrs (early morning)",
+      "season": "Oct-Mar",
+      "tags": [
+        "cycling",
+        "heritage"
+      ],
+      "notes": "Gateway, Marine Drive, Crawford Market, Kala Ghoda. Run by several operators; find one with good reviews.",
+      "link": "https://www.thrillophilia.com/tours/mumbai-cycle-tour-heritage-special",
+      "getThere": "WR/CR to Churchgate or CSMT",
+      "cost": "₹800-2,000",
+      "fee": "paid"
+    },
+    {
+      "name": "Midnight / night cycling",
+      "category": "city",
+      "area": "Colaba to Worli Sea Face",
+      "distanceKm": 0,
+      "difficulty": "Easy",
+      "duration": "4-5 hrs",
+      "season": "Oct-Mar",
+      "tags": [
+        "cycling",
+        "night"
+      ],
+      "notes": "Third-party listing showed ~INR 749 incl. guide and meals; verify current price.",
+      "link": "https://highape.com/mumbai/events/mumbai-midnight-cycling-by-mumbai-travel-club-nu5qf3m76v",
+      "getThere": "WR to Churchgate (start usually Colaba)",
+      "cost": "₹750-1,500",
+      "fee": "paid"
+    },
+    {
+      "name": "Reality Tours: Dharavi walk & bicycle tour",
+      "category": "city",
+      "area": "Dharavi",
+      "distanceKm": 0,
+      "difficulty": "Easy",
+      "duration": "2.5 hrs",
+      "season": "All year",
+      "tags": [
+        "social impact",
+        "walk",
+        "cycling"
+      ],
+      "notes": "Most profits go to their NGO, Reality Gives.",
+      "link": "https://realitytoursandtravel.com",
+      "getThere": "WR/CR/Harbour to Mahim Junction",
+      "cost": "₹1,000-2,000",
+      "fee": "paid"
+    },
+    {
+      "name": "Fort heritage walk",
+      "category": "city",
+      "area": "Fort / Ballard Estate",
+      "distanceKm": 0,
+      "difficulty": "Easy",
+      "duration": "2-3 hrs",
+      "season": "Oct-Mar",
+      "tags": [
+        "walk",
+        "architecture"
+      ],
+      "notes": "Gothic & Art Deco: Victorian and Art Deco Ensemble (UNESCO). Khaki Tours is a well-known operator.",
+      "link": null,
+      "getThere": "CR to CSMT or WR to Churchgate",
+      "cost": "Free self-guided; ₹500-2,000 guided",
+      "fee": "free"
+    },
+    {
+      "name": "Khotachiwadi & Girgaon walk",
+      "category": "city",
+      "area": "Girgaon",
+      "distanceKm": 0,
+      "difficulty": "Easy",
+      "duration": "2 hrs",
+      "season": "All year",
+      "tags": [
+        "walk",
+        "east indian homes"
+      ],
+      "notes": "Old Portuguese-style village houses in the middle of the city.",
+      "link": null,
+      "getThere": "WR to Charni Road or Girgaon metro",
+      "cost": "Free self-guided; ₹500-1,500 guided",
+      "fee": "free"
+    },
+    {
+      "name": "Bandra village & street art walk",
+      "category": "city",
+      "area": "Ranwar / Chapel Road, Bandra",
+      "distanceKm": 0,
+      "difficulty": "Easy",
+      "duration": "2 hrs",
+      "season": "All year",
+      "tags": [
+        "walk",
+        "street art"
+      ],
+      "notes": null,
+      "link": null,
+      "getThere": "WR/Harbour to Bandra",
+      "cost": "Free self-guided",
+      "fee": "free"
+    },
+    {
+      "name": "Mumbai food walk (Mohammed Ali Road / Khau Galli)",
+      "category": "city",
+      "area": "Bhendi Bazaar / Ghatkopar",
+      "distanceKm": 0,
+      "difficulty": "Easy",
+      "duration": "3 hrs",
+      "season": "All year (Ramzan nights special)",
+      "tags": [
+        "food",
+        "walk"
+      ],
+      "notes": null,
+      "link": null,
+      "getThere": "CR/Harbour to Masjid or Sandhurst Road",
+      "cost": "₹300-800 food; ₹1,500+ guided",
+      "fee": "paid"
+    },
+    {
+      "name": "Elephanta Caves",
+      "category": "city",
+      "area": "Ferry from Gateway of India",
+      "distanceKm": 10,
+      "difficulty": "Easy",
+      "duration": "Half day",
+      "season": "Oct-May",
+      "tags": [
+        "UNESCO",
+        "ferry"
+      ],
+      "notes": "Ferries stop in rough monsoon sea; closed Mondays.",
+      "link": null,
+      "getThere": "Ferry from Gateway of India (CR to CSMT / WR to Churchgate)",
+      "cost": "₹300-600 (ferry ~₹260 return + entry ₹40)",
+      "fee": "paid"
+    },
+    {
+      "name": "Kala Ghoda Arts Festival",
+      "category": "city",
+      "area": "Kala Ghoda",
+      "distanceKm": 0,
+      "difficulty": null,
+      "duration": "9 days",
+      "season": "February",
+      "tags": [
+        "festival",
+        "art"
+      ],
+      "notes": "Annual; free events, workshops, heritage walks.",
+      "link": null,
+      "getThere": "CR to CSMT or WR to Churchgate",
+      "cost": "Mostly free",
+      "fee": "free"
+    },
+    {
+      "name": "Banganga Tank & Walkeshwar",
+      "category": "city",
+      "area": "Malabar Hill",
+      "distanceKm": 0,
+      "difficulty": "Easy",
+      "duration": "1-2 hrs",
+      "season": "All year",
+      "tags": [
+        "heritage",
+        "quiet"
+      ],
+      "notes": "Pair with the Malabar Hill elevated nature trail.",
+      "link": null,
+      "getThere": "WR to Grant Road, bus/taxi to Walkeshwar",
+      "cost": "Free",
+      "fee": "free"
+    },
+    {
+      "name": "Dabbawala experience",
+      "category": "city",
+      "area": "Churchgate / Lower Parel",
+      "distanceKm": 0,
+      "difficulty": "Easy",
+      "duration": "1-2 hrs",
+      "season": "Weekdays",
+      "tags": [
+        "unique"
+      ],
+      "notes": "Tours shadow the lunch-box delivery system.",
+      "link": null,
+      "getThere": "WR to Churchgate",
+      "cost": "₹500-1,500 guided",
+      "fee": "paid"
+    },
+    {
+      "name": "Pottery / art workshops",
+      "category": "city",
+      "area": "Across the city",
+      "distanceKm": 0,
+      "difficulty": "Easy",
+      "duration": "2-3 hrs",
+      "season": "All year",
+      "tags": [
+        "workshop"
+      ],
+      "notes": "Check Insider/District, Sortmyscene and LBB for weekend workshops.",
+      "link": null,
+      "getThere": "Varies",
+      "cost": "₹1,000-3,000 per workshop",
+      "fee": "paid"
+    },
+    {
+      "name": "Sanjay Gandhi National Park & Kanheri Caves",
+      "category": "nature",
+      "area": "Borivali",
+      "distanceKm": 30,
+      "difficulty": "Easy",
+      "duration": "Half day",
+      "season": "All year (lush Jul-Sep)",
+      "tags": [
+        "forest",
+        "caves",
+        "cycling"
+      ],
+      "notes": "Large national park within city limits; 100+ Buddhist rock-cut caves; cycles on rent at the gate.",
+      "link": "https://www.timeout.com/mumbai/things-to-do/sanjay-gandhi-national-park",
+      "getThere": "WR to Borivali, walk to main gate",
+      "cost": "₹100-300 (park + caves entry, cycle rent)",
+      "fee": "paid"
+    },
+    {
+      "name": "Flamingo boat safari, Thane Creek",
+      "category": "nature",
+      "area": "Airoli (CMBC) / Bhandup",
+      "distanceKm": 30,
+      "difficulty": "Easy",
+      "duration": "~2 hrs (45 min boat)",
+      "season": "Nov-May",
+      "tags": [
+        "birding",
+        "boat"
+      ],
+      "notes": "Run by the Maharashtra Mangrove Cell; tide-dependent timings, book ahead.",
+      "link": "https://treksandtrails.org/tours/flamingo-boat-safari-airoli-creek",
+      "getThere": "Trans-Harbour to Airoli or CR to Bhandup",
+      "cost": "₹400-1,000 (boat ₹300-400 weekday/weekend)",
+      "fee": "paid"
+    },
+    {
+      "name": "Shoreline walk / intertidal trail",
+      "category": "nature",
+      "area": "Juhu, Haji Ali, Marine Drive",
+      "distanceKm": 0,
+      "difficulty": "Easy",
+      "duration": "2 hrs (low tide)",
+      "season": "Oct-May",
+      "tags": [
+        "marine life"
+      ],
+      "notes": "Marine Life of Mumbai runs free shore walks.",
+      "link": null,
+      "getThere": "WR to Santacruz/Vile Parle (Juhu) or Mahalaxmi (Haji Ali)",
+      "cost": "Free",
+      "fee": "free"
+    },
+    {
+      "name": "Maharashtra Nature Park",
+      "category": "nature",
+      "area": "Mahim / Dharavi",
+      "distanceKm": 0,
+      "difficulty": "Easy",
+      "duration": "2 hrs",
+      "season": "All year",
+      "tags": [
+        "birding",
+        "nature walk"
+      ],
+      "notes": "Weekend nature trails and butterfly walks.",
+      "link": null,
+      "getThere": "WR/CR to Mahim Junction or Sion",
+      "cost": "₹50-200",
+      "fee": "paid"
+    },
+    {
+      "name": "Yeoor Hills",
+      "category": "nature",
+      "area": "Thane",
+      "distanceKm": 30,
+      "difficulty": "Easy",
+      "duration": "Half day",
+      "season": "Jun-Feb",
+      "tags": [
+        "birding",
+        "monsoon walk"
+      ],
+      "notes": null,
+      "link": null,
+      "getThere": "CR to Thane, bus/rickshaw to Upvan Lake gate",
+      "cost": "₹50-150",
+      "fee": "free"
+    },
+    {
+      "name": "Karnala Bird Sanctuary",
+      "category": "nature",
+      "area": "Panvel",
+      "distanceKm": 60,
+      "difficulty": "Easy",
+      "duration": "Half day",
+      "season": "Oct-Mar",
+      "tags": [
+        "birding"
+      ],
+      "notes": "Same place as the Karnala fort trek.",
+      "link": null,
+      "getThere": "Harbour/CR to Panvel, bus to sanctuary gate",
+      "cost": "₹100-300",
+      "fee": "paid"
+    },
+    {
+      "name": "Subko",
+      "category": "cafes",
+      "area": "Bandra (Chuim / Mary Lodge), Colaba",
+      "distanceKm": 0,
+      "difficulty": null,
+      "duration": null,
+      "season": null,
+      "tags": [
+        "specialty coffee",
+        "bakehouse"
+      ],
+      "notes": "Most-cited specialty coffee in the city; Colaba outlet has a cacao mill.",
+      "link": null,
+      "getThere": "WR/Harbour to Bandra (or Churchgate for Colaba)",
+      "cost": "₹300-700 per person",
+      "fee": "paid"
+    },
+    {
+      "name": "Blue Tokai, Pali Hill",
+      "category": "cafes",
+      "area": "Bandra",
+      "distanceKm": 0,
+      "difficulty": null,
+      "duration": null,
+      "season": null,
+      "tags": [
+        "specialty coffee"
+      ],
+      "notes": null,
+      "link": null,
+      "getThere": "WR/Harbour to Bandra",
+      "cost": "₹300-600 per person",
+      "fee": "paid"
+    },
+    {
+      "name": "Birdsong",
+      "category": "cafes",
+      "area": "Bandra",
+      "distanceKm": 0,
+      "difficulty": null,
+      "duration": null,
+      "season": null,
+      "tags": [
+        "brunch",
+        "organic"
+      ],
+      "notes": null,
+      "link": null,
+      "getThere": "WR/Harbour to Bandra",
+      "cost": "₹500-1,000 per person",
+      "fee": "paid"
+    },
+    {
+      "name": "Koinonia Coffee Roasters",
+      "category": "cafes",
+      "area": "Bandra",
+      "distanceKm": 0,
+      "difficulty": null,
+      "duration": null,
+      "season": null,
+      "tags": [
+        "specialty coffee"
+      ],
+      "notes": null,
+      "link": null,
+      "getThere": "WR/Harbour to Bandra",
+      "cost": "₹300-700 per person",
+      "fee": "paid"
+    },
+    {
+      "name": "Araku Coffee",
+      "category": "cafes",
+      "area": "Colaba",
+      "distanceKm": 0,
+      "difficulty": null,
+      "duration": null,
+      "season": null,
+      "tags": [
+        "specialty coffee",
+        "bakery"
+      ],
+      "notes": "In-house bakehouse with slow-fermented breads.",
+      "link": null,
+      "getThere": "WR to Churchgate",
+      "cost": "₹400-900 per person",
+      "fee": "paid"
+    },
+    {
+      "name": "Mag St. Cafe",
+      "category": "cafes",
+      "area": "Colaba / Kala Ghoda",
+      "distanceKm": 0,
+      "difficulty": null,
+      "duration": null,
+      "season": null,
+      "tags": [
+        "breakfast",
+        "sourdough"
+      ],
+      "notes": null,
+      "link": null,
+      "getThere": "WR to Churchgate / CR to CSMT",
+      "cost": "₹600-1,200 per person",
+      "fee": "paid"
+    },
+    {
+      "name": "Kala Ghoda Café",
+      "category": "cafes",
+      "area": "Kala Ghoda, Fort",
+      "distanceKm": 0,
+      "difficulty": null,
+      "duration": null,
+      "season": null,
+      "tags": [
+        "art",
+        "classic"
+      ],
+      "notes": null,
+      "link": null,
+      "getThere": "CR to CSMT or WR to Churchgate",
+      "cost": "₹400-900 per person",
+      "fee": "paid"
+    },
+    {
+      "name": "Kitab Khana",
+      "category": "cafes",
+      "area": "Fort",
+      "distanceKm": 0,
+      "difficulty": null,
+      "duration": null,
+      "season": null,
+      "tags": [
+        "bookstore cafe"
+      ],
+      "notes": null,
+      "link": null,
+      "getThere": "CR to CSMT",
+      "cost": "₹300-700 per person",
+      "fee": "paid"
+    },
+    {
+      "name": "Britannia & Co.",
+      "category": "cafes",
+      "area": "Ballard Estate",
+      "distanceKm": 0,
+      "difficulty": null,
+      "duration": null,
+      "season": null,
+      "tags": [
+        "irani",
+        "heritage"
+      ],
+      "notes": "Berry pulao; weekday lunch only.",
+      "link": null,
+      "getThere": "CR to CSMT",
+      "cost": "₹600-1,200 per person",
+      "fee": "paid"
+    },
+    {
+      "name": "Kyani & Co.",
+      "category": "cafes",
+      "area": "Marine Lines",
+      "distanceKm": 0,
+      "difficulty": null,
+      "duration": null,
+      "season": null,
+      "tags": [
+        "irani",
+        "heritage"
+      ],
+      "notes": "Bun maska and chai.",
+      "link": null,
+      "getThere": "WR to Marine Lines or Charni Road",
+      "cost": "₹150-400 per person",
+      "fee": "paid"
+    },
+    {
+      "name": "Yazdani Bakery",
+      "category": "cafes",
+      "area": "Fort",
+      "distanceKm": 0,
+      "difficulty": null,
+      "duration": null,
+      "season": null,
+      "tags": [
+        "irani",
+        "bakery"
+      ],
+      "notes": null,
+      "link": null,
+      "getThere": "CR to CSMT",
+      "cost": "₹100-300 per person",
+      "fee": "paid"
+    },
+    {
+      "name": "Prithvi Café",
+      "category": "cafes",
+      "area": "Juhu",
+      "distanceKm": 0,
+      "difficulty": null,
+      "duration": null,
+      "season": null,
+      "tags": [
+        "theatre",
+        "outdoor"
+      ],
+      "notes": "Irish coffee; pair with a play at Prithvi Theatre.",
+      "link": null,
+      "getThere": "WR to Vile Parle or Andheri",
+      "cost": "₹300-600 per person",
+      "fee": "paid"
+    },
+    {
+      "name": "Leaping Windows",
+      "category": "cafes",
+      "area": "Versova",
+      "distanceKm": 0,
+      "difficulty": null,
+      "duration": null,
+      "season": null,
+      "tags": [
+        "comics library"
+      ],
+      "notes": null,
+      "link": null,
+      "getThere": "Metro Line 1 to Versova",
+      "cost": "₹300-700 per person",
+      "fee": "paid"
+    },
+    {
+      "name": "Candies",
+      "category": "cafes",
+      "area": "Bandra",
+      "distanceKm": 0,
+      "difficulty": null,
+      "duration": null,
+      "season": null,
+      "tags": [
+        "classic",
+        "budget"
+      ],
+      "notes": null,
+      "link": null,
+      "getThere": "WR/Harbour to Bandra",
+      "cost": "₹200-500 per person",
+      "fee": "paid"
+    },
+    {
+      "name": "The Bombay Canteen",
+      "category": "cafes",
+      "area": "Lower Parel",
+      "distanceKm": 0,
+      "difficulty": null,
+      "duration": null,
+      "season": null,
+      "tags": [
+        "restaurant",
+        "aesthetic"
+      ],
+      "notes": "Restaurant rather than a cafe; book ahead.",
+      "link": null,
+      "getThere": "WR to Lower Parel or CR to Parel",
+      "cost": "₹1,500-2,500 per person",
+      "fee": "paid"
+    }
+  ]
+}
