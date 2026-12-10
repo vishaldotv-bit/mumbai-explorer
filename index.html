@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mumbai Explorer</title>
+  <meta name="claude:search" content="A phone app of treks, hill stations, beaches, adventure activities, city tours and cafes around Mumbai, styled like a suburban rail route map. Browse what is in season, plan trips on a calendar, track what you have done, and find cheap cafes and restaurants near you or a station. Works offline as an installable web app.">
+  <meta name="description" content="Treks, getaways, adventure and cafes in and around Mumbai. Works offline.">
+  <meta name="theme-color" content="#0b6b3f">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Mumbai Explorer">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="app">
+    <!-- DISCOVER -->
+    <section class="view" data-view="discover">
+      <header class="band">
+        <div class="band-top">
+          <span id="today-line" class="band-kicker"></span>
+          <span class="band-actions">
+            <span id="offline-badge" class="pill-offline" hidden>Offline</span>
+            <button id="install-btn" class="icon-btn on-band" hidden aria-label="Install app" data-icon="install"></button>
+            <button class="icon-btn on-band" data-add aria-label="Add an experience" data-icon="plus"></button>
+          </span>
+        </div>
+        <h1 class="display">Where to next?</h1>
+        <label class="search">
+          <span data-icon="search"></span>
+          <input id="q" type="search" placeholder="Search treks, cafes, places" autocomplete="off" enterkeyhint="search">
+        </label>
+        <div class="strip-head">
+          <span id="strip-title"></span>
+          <button id="strip-all" class="link-on-band">See all</button>
+        </div>
+        <div id="strip" class="strip" role="list"></div>
+      </header>
+
+      <div class="wrap">
+        <div id="lines" class="lines" role="tablist" aria-label="Buckets"></div>
+        <div class="toolbar">
+          <span id="result-count" class="count"></span>
+          <span class="toolbar-right">
+            <label class="select-wrap"><span class="sr">Sort</span>
+              <select id="sort">
+                <option value="season">In season first</option>
+                <option value="distance">Nearest first</option>
+                <option value="name">A to Z</option>
+              </select>
+            </label>
+            <button id="filters-btn" class="btn-quiet"><span data-icon="sliders"></span>Filters<span id="filter-count" class="dot-count" hidden></span></button>
+          </span>
+        </div>
+        <div id="active-filters" class="active-filters"></div>
+        <div id="list" class="timetable"></div>
+        <div class="footer-slot"></div>
+      </div>
+    </section>
+
+    <!-- PLAN -->
+    <section class="view" data-view="plan" hidden>
+      <header class="band band-short">
+        <div class="band-top"><span class="band-kicker">Your calendar</span>
+          <span class="cal-nav">
+            <button id="cal-prev" class="icon-btn on-band" aria-label="Previous month" data-icon="left"></button>
+            <button id="cal-today" class="link-on-band">Today</button>
+            <button id="cal-next" class="icon-btn on-band" aria-label="Next month" data-icon="right"></button>
+          </span>
+        </div>
+        <h1 id="cal-title" class="display"></h1>
+        <p id="cal-sub" class="band-sub"></p>
+      </header>
+      <div class="wrap">
+        <div class="cal-card">
+          <div class="cal-grid cal-dow"><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span></div>
+          <div id="cal-grid" class="cal-grid"></div>
+        </div>
+        <div id="cal-day"></div>
+        <div class="section-head"><h2>Coming up</h2><button id="ics-all" class="btn-quiet"><span data-icon="download"></span>Add all to phone calendar</button></div>
+        <div id="upcoming" class="timetable"></div>
+        <div class="footer-slot"></div>
+      </div>
+    </section>
+
+    <!-- EAT -->
+    <section class="view" data-view="eat" hidden>
+      <header class="band band-short">
+        <div class="band-top"><span class="band-kicker">Cafes &amp; restaurants</span></div>
+        <h1 class="display">Cheap eats nearby</h1>
+        <p id="eat-intro" class="band-sub"></p>
+        <div class="eat-actions">
+          <button id="locate" class="btn-band"><span data-icon="locate"></span>Near me</button>
+          <button id="pick-station" class="btn-band ghost"><span data-icon="train"></span><span id="station-label">Choose a station</span></button>
+        </div>
+      </header>
+      <div class="wrap">
+        <div class="eat-controls">
+          <div class="seg" id="radius" role="radiogroup" aria-label="Radius">
+            <button data-r="1">1 km</button><button data-r="2">2 km</button><button data-r="3" aria-pressed="true">3 km</button><button data-r="5">5 km</button>
+          </div>
+          <div class="chips" id="eat-types">
+            <button data-t="" aria-pressed="true">All</button><button data-t="c">Cafes</button><button data-t="r">Restaurants</button><button data-t="f">Fast food</button><button data-t="i">Desserts</button>
+            <button id="veg" class="chip-veg" aria-pressed="false">Pure veg</button>
+          </div>
+          <div class="eat-row2">
+            <label class="search search-plain"><span data-icon="search"></span><input id="eat-q" type="search" placeholder="Filter: chai, pizza, dosa…" autocomplete="off"></label>
+            <label class="select-wrap"><span class="sr">Sort</span><select id="eat-sort"><option value="price">Cheapest</option><option value="dist">Nearest</option></select></label>
+          </div>
+        </div>
+        <p id="eat-status" class="status-line"></p>
+        <div id="eat-list" class="timetable"></div>
+        <p class="fineprint">Price bands marked “est.” are guesses from the place type, cuisine and chain. Tap Price to correct one; your answer is kept. Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>.</p>
+        <div class="footer-slot"></div>
+      </div>
+    </section>
+
+    <!-- SAVED -->
+    <section class="view" data-view="saved" hidden>
+      <header class="band band-short">
+        <div class="band-top"><span class="band-kicker">Your list</span><span class="band-actions"><button class="icon-btn on-band" data-add aria-label="Add an experience" data-icon="plus"></button></span></div>
+        <h1 class="display">Saved</h1>
+        <div id="stats" class="stats"></div>
+      </header>
+      <div class="wrap">
+        <div class="seg seg-wide" id="saved-tabs">
+          <button data-s="wishlist" aria-pressed="true">Wishlist</button><button data-s="planned">Planned</button><button data-s="done">Done</button><button data-s="custom">Added</button>
+        </div>
+        <div id="saved-list" class="timetable"></div>
+
+        <div class="panel">
+          <h2>Keep your data safe</h2>
+          <p>Plans, ratings, notes and things you add are stored on this phone. Download a backup now and then, or to move to a new phone.</p>
+          <div class="btn-row">
+            <button id="export-backup" class="btn"><span data-icon="download"></span>Back up</button>
+            <label class="btn btn-outline"><span data-icon="upload"></span>Restore<input id="import-backup" type="file" accept="application/json,.json" hidden></label>
+          </div>
+        </div>
+        <div class="panel">
+          <h2>Add to the main list</h2>
+          <p>To keep something you added for good, copy it and paste it at the end of <code>data/experiences.json</code> on GitHub.</p>
+          <button id="copy-custom" class="btn btn-outline"><span data-icon="copy"></span>Copy my items</button>
+        </div>
+        <div class="panel">
+          <h2>Install on your phone</h2>
+          <p><b>Android, Chrome:</b> menu ⋮, then Install app.<br><b>iPhone, Safari:</b> Share, then Add to Home Screen.<br>Open it once with signal; after that it works on the trail.</p>
+        </div>
+        <div class="footer-slot"></div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="tabbar" aria-label="Sections">
+    <button data-tab="discover" aria-current="page"><span data-icon="compass"></span>Discover</button>
+    <button data-tab="plan"><span data-icon="calendar"></span>Plan</button>
+    <button data-tab="eat"><span data-icon="cup"></span>Eat</button>
+    <button data-tab="saved"><span data-icon="bookmark"></span>Saved</button>
+  </nav>
+
+  <dialog id="sheet" class="sheet"><div id="sheet-body" class="sheet-body"></div></dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <template id="footer-tpl">
+    <footer class="credit">
+      <div class="credit-line"><span></span><b>Mumbai Explorer</b><span></span></div>
+      <p>Crafted by <b>Vishal</b></p>
+      <p class="credit-small">© <span class="yr"></span> Vishal. All rights reserved.</p>
+    </footer>
+  </template>
+  <script src="app.js"></script>
+</body>
+</html>
